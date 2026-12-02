@@ -1,0 +1,20 @@
+# Credenciais: ficam fora do GitHub
+.env
+.vscode/launch.json
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+
+# Evidencias geradas pelo Playwright e pelo pytest-html
+test-results/
+playwright-report/
+playwright-report.html
+reports/
+videos/
+screenshots/
