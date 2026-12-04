@@ -36,8 +36,10 @@ Para depurar com F5, crie o `.vscode/launch.json` conforme o roteiro, usando `"e
   - `navbar_component.py`: barra superior (Entrar, Sair e links das abas)
   - `login_modal_page.py`: modal de login (US01)
   - `portfolio_page.py`: carteira de investimentos (US02)
+  - `asset_manager_page.py`: gerenciamento público de taxas dos ativos (US05)
 - `tests/ui/conftest.py`: fixtures dos Page Objects, `logged_page` (navegador já autenticado) e captura de tela ao fim de cada teste
 - `tests/ui/test_auth_ui.py`: abertura e fechamento do modal, login com sucesso e credenciais inválidas
+- `tests/ui/test_asset_manager_ui.py`: tabela pública, alteração de taxa anual e persistência após recarregar
 - `tests/data/`: massa de dados em CSV para o teste DDT
 
 ## Regra do grupo
